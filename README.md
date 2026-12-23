@@ -1,33 +1,25 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/shu64am/shu64am/main/assets/profile-banner.svg" alt="Shubham — developer building bots, APIs and mobile tools" width="100%">
+  <img src="https://raw.githubusercontent.com/shu64am/shu64am/main/assets/profile-banner.svg" alt="Shubham — Alex Modz personal profile" width="100%">
+  <br><br>
+  <img src="https://raw.githubusercontent.com/shu64am/shu64am/main/assets/alex-modz-logo.jpg" alt="Alex Modz logo" width="245">
   <br>
-  <p><strong>BOT DEVELOPMENT · BACKEND APIs · MOBILE TOOLS</strong></p>
+  <h2>SHUBHAM <span style="color:#ef233c">·</span> ALEX MODZ</h2>
+  <p><strong>SOFTWARE BUILDER&nbsp; · &nbsp;DIGITAL CREATOR</strong></p>
+  <p>Turning ideas into useful digital experiences.</p>
+  <a href="https://t.me/alexmodzofc">
+    <img src="https://img.shields.io/badge/TELEGRAM-JOIN%20THE%20CHANNEL-EA1D2C?style=for-the-badge&logo=telegram&logoColor=white" alt="Join Alex Modz on Telegram">
+  </a>
 </div>
 
 ---
 
-### Hi, I'm Shubham
+### About
 
-I build practical bots, backend APIs, and mobile tools—with a focus on useful automation and reliable experiences. My projects use **Python**, **Rust**, and **Kotlin**.
+Hey, I'm **Shubham** — the creator behind **Alex Modz**. I enjoy building, experimenting, and making digital experiences that are practical, polished, and easy to use.
 
-### Tech
-
-<p>
-  <img src="https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=F04452" alt="Python">
-  <img src="https://img.shields.io/badge/Rust-18181B?style=flat-square&logo=rust&logoColor=F04452" alt="Rust">
-  <img src="https://img.shields.io/badge/Kotlin-18181B?style=flat-square&logo=kotlin&logoColor=F04452" alt="Kotlin">
-</p>
-
-### Featured project
-
-- **[Alex Tool](https://github.com/shu64am/alextool)** — a Kotlin-based utility project.
-
-### Connect
-
-For questions or collaboration, open a discussion or issue in the relevant public repository.
-
----
+This is my personal space on GitHub. Thanks for stopping by.
 
 <div align="center">
-  <sub>Building useful things, one release at a time.</sub>
+  <br>
+  <sub><strong>BUILD&nbsp; · &nbsp;CREATE&nbsp; · &nbsp;KEEP IMPROVING</strong></sub>
 </div>
