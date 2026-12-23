@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Shubham — Alex Modz</title>
-  <desc id="desc">A bold red and black personal profile banner for Shubham, creator behind Alex Modz.</desc>
+  <title id="title">Alex Modz — Personal Profile</title>
+  <desc id="desc">A bold red and black personal profile banner for the Alex Modz brand.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#050506"/>
@@ -30,9 +30,9 @@
   <path d="M64 70V286" stroke="url(#red)" stroke-width="7" stroke-linecap="round"/>
   <path d="M64 70H160" stroke="#ff263f" stroke-width="2" stroke-opacity="0.8"/>
   <text x="98" y="118" fill="#ff8b98" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="5">PERSONAL PROFILE</text>
-  <text x="96" y="198" fill="#ffffff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="72" font-weight="800" letter-spacing="3">SHUBHAM</text>
-  <text x="100" y="250" fill="#ff263f" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="31" font-weight="800" letter-spacing="4">ALEX MODZ</text>
-  <text x="100" y="295" fill="#e7c8cb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="500" letter-spacing="2">SOFTWARE BUILDER  ·  DIGITAL CREATOR</text>
+  <text x="96" y="198" fill="#ffffff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="64" font-weight="800" letter-spacing="3">ALEX MODZ</text>
+  <text x="100" y="250" fill="#ff263f" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="26" font-weight="800" letter-spacing="3">DIGITAL CREATOR</text>
+  <text x="100" y="295" fill="#e7c8cb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="500" letter-spacing="2">BUILD  ·  CREATE  ·  KEEP IMPROVING</text>
   <circle cx="965" cy="180" r="106" fill="none" stroke="#ed102a" stroke-opacity="0.12" stroke-width="22"/>
   <circle cx="965" cy="180" r="91" fill="none" stroke="#ff263f" stroke-opacity="0.74" stroke-width="3" filter="url(#softGlow)"/>
   <circle cx="965" cy="180" r="72" fill="#0a0809" fill-opacity="0.78" stroke="#ff5969" stroke-opacity="0.34" stroke-width="1.5"/>
