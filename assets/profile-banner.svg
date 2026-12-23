@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Shubham — Developer</title>
+  <desc id="desc">A dark red gradient banner for a developer working on bots, APIs and mobile tools.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111114"/>
+      <stop offset="0.58" stop-color="#241014"/>
+      <stop offset="1" stop-color="#64151f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="1" cy="0" r="1">
+      <stop offset="0" stop-color="#ef4444" stop-opacity="0.52"/>
+      <stop offset="1" stop-color="#ef4444" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#background)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glow)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+  <path d="M0 286H1200" stroke="#f04452" stroke-opacity="0.78" stroke-width="2"/>
+  <rect x="72" y="70" width="7" height="150" rx="3.5" fill="#f04452"/>
+  <text x="108" y="142" fill="#fff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="64" font-weight="750" letter-spacing="3">SHUBHAM</text>
+  <text x="111" y="187" fill="#f2c6ca" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="500" letter-spacing="2">BOTS  ·  APIs  ·  MOBILE TOOLS</text>
+  <text x="111" y="239" fill="#fca5a5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="3">SOFTWARE DEVELOPER</text>
+  <circle cx="1072" cy="160" r="74" fill="none" stroke="#f04452" stroke-opacity="0.22" stroke-width="1.5"/>
+  <circle cx="1072" cy="160" r="52" fill="none" stroke="#f04452" stroke-opacity="0.38" stroke-width="1.5"/>
+  <circle cx="1072" cy="160" r="30" fill="#ef4444" fill-opacity="0.12" stroke="#fca5a5" stroke-opacity="0.72" stroke-width="1.5"/>
+  <circle cx="1072" cy="160" r="6" fill="#fecaca"/>
+  <circle cx="1146" cy="160" r="4" fill="#fca5a5"/>
+  <circle cx="998" cy="160" r="4" fill="#fca5a5"/>
+  <circle cx="1072" cy="86" r="4" fill="#fca5a5"/>
+  <circle cx="1072" cy="234" r="4" fill="#fca5a5"/>
+</svg>
