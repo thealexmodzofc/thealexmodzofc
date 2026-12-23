@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/thealexmodzofc/thealexmodzofc/main/assets/profile-banner.svg" alt="Alex Modz personal profile" width="100%">
+  <img src="https://raw.githubusercontent.com/thealexmodzofc/thealexmodzofc/main/assets/profile-banner-clean.svg" alt="Alex Modz personal profile" width="100%">
   <br><br>
   <img src="https://raw.githubusercontent.com/thealexmodzofc/thealexmodzofc/main/assets/alex-modz-logo.jpg" alt="Alex Modz logo" width="245">
   <br>
