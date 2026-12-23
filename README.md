@@ -13,14 +13,18 @@
 
 </div>
 
-## 🔴 About Me
+<h2 align="center">⚡ About Me</h2>
 
-```yaml
-name: Alex Modz
-role: Software Builder & Digital Creator
-focus: Useful, polished, easy-to-use experiences
-motto: Build · Create · Keep Improving
-```
+<div align="center">
+
+**Hey, I'm Alex 👋**<br>
+I turn ideas into software that looks clean and feels easy to use.
+
+| 💻 Build | 🎨 Create | 🚀 Improve |
+|:---:|:---:|:---:|
+| Useful software | Digital experiences | A little better every time |
+
+</div>
 
 ## 🔥 GitHub Streak
 
