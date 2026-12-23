@@ -7,9 +7,7 @@
 <a href="https://t.me/alexmodzofc"><img src="https://img.shields.io/badge/JOIN%20MY%20TELEGRAM-EA1D2C?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
 <img src="https://komarev.com/ghpvc/?username=thealexmodzofc&color=EA1D2C&style=for-the-badge&label=VISITORS" alt="Visitors">
 
-<br><br>
 
-<img src="https://raw.githubusercontent.com/thealexmodzofc/thealexmodzofc/main/assets/alex-modz-logo.jpg" width="220" alt="Alex Modz logo">
 
 </div>
 
