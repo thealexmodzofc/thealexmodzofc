@@ -1,25 +1,23 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/thealexmodzofc/thealexmodzofc/main/assets/profile-banner-clean.svg" alt="Alex Modz personal profile" width="100%">
-  <br><br>
-  <img src="https://raw.githubusercontent.com/thealexmodzofc/thealexmodzofc/main/assets/alex-modz-logo.jpg" alt="Alex Modz logo" width="245">
-  <br>
-  <h2>ALEX MODZ</h2>
-  <p><strong>SOFTWARE BUILDER&nbsp; · &nbsp;DIGITAL CREATOR</strong></p>
-  <p>Turning ideas into useful digital experiences.</p>
-  <a href="https://t.me/alexmodzofc">
-    <img src="https://img.shields.io/badge/TELEGRAM-JOIN%20THE%20CHANNEL-EA1D2C?style=for-the-badge&logo=telegram&logoColor=white" alt="Join Alex Modz on Telegram">
-  </a>
+  <img src="https://raw.githubusercontent.com/thealexmodzofc/thealexmodzofc/main/assets/profile-banner-clean.svg" alt="Alex Modz" width="100%">
+
+  <h3>Software Builder · Digital Creator</h3>
+
+  <a href="https://t.me/alexmodzofc"><img src="https://img.shields.io/badge/Telegram-Join-EA1D2C?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
 </div>
 
----
+<img src="https://img.shields.io/badge/ABOUT%20ME-EA1D2C?style=for-the-badge" alt="About me">
 
-### About Alex Modz
+- 🔭 Building useful, polished and easy-to-use digital experiences
+- 🌱 Always learning, always improving
+- 💡 Turning ideas into practical software
+- 💬 Updates and new work on [Telegram](https://t.me/alexmodzofc)
 
-A personal space for creativity, software, and useful digital experiences. Built with curiosity and a focus on making ideas practical, polished, and easy to use.
+<img src="https://img.shields.io/badge/STATS-EA1D2C?style=for-the-badge" alt="Stats">
 
-Thanks for stopping by.
+<img src="https://streak-stats.demolab.com?user=thealexmodzofc&theme=dark&hide_border=true&ring=EA1D2C&fire=EA1D2C&currStreakLabel=EA1D2C" alt="GitHub streak">
 
 <div align="center">
   <br>
-  <sub><strong>BUILD&nbsp; · &nbsp;CREATE&nbsp; · &nbsp;KEEP IMPROVING</strong></sub>
+  <sub><strong>BUILD · CREATE · KEEP IMPROVING</strong></sub>
 </div>
